@@ -12,14 +12,14 @@
 
 2. Generar el formulario y en cada <input/> colocar el atributo onChange llamando a la funccion handleInputChange
 
-``<form onSubmit={onSubmitHandle}>`
+`<form onSubmit={onSubmitHandle}>`
   `<input`
     `type="text"`
     `onChange={handleInputChange}`
     `value={'nombreObjeto.nombreAtributo'}`
     `name="nombreAtributo"`
 `<form/>`
-`` `
+
 
 ***Es muy importante que el atributo name del input coincida con el atributo que queremos que tenga el objeto final **(el mismo que inicializamos en el useForm)
 
