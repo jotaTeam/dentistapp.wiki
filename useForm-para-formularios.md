@@ -29,11 +29,11 @@
 con toda la información completamente actualizada y lista para ser despachada
 
 
-`const onSubmitHandle = (e) => {
-  e.preventDefault(); //importante para que la página sea reactiva
+`const onSubmitHandle = (e) => {`
+  `e.preventDefault(); //importante para que la página sea reactiva`
 
-  console.log('nombreObjeto');
-}`
+  `console.log('nombreObjeto');`
+`}`
 
 
 
