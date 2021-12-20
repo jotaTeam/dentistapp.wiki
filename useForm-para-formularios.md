@@ -17,12 +17,12 @@
   <input
     type="text"
     onChange={handleInputChange}
-    value={'nombreObjeto.nombreAtributo'}
+    value={nombreObjeto.nombreAtributo}
     name="nombreAtributo"
 <form/>
 ```
 
-* **Es muy importante que el atributo name del input coincida con el atributo que queremos que tenga el objeto final **(el mismo que inicializamos en el useForm)
+* **Es muy importante que el atributo name del input coincida con el atributo que queremos que tenga el objeto final** (el mismo que inicializamos en el useForm)
 
 
 
